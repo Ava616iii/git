@@ -1,6 +1,6 @@
 {
-  "source": "github-actions-eastmoney-error",
-  "updatedAt": "02:42:50",
+  "source": "github-actions-eastmoney",
+  "updatedAt": "06:33:12",
   "overview": {
     "news": "24",
     "stocks": "8",
@@ -8,14 +8,14 @@
     "alerts": "16"
   },
   "status": {
-    "mode": "数据源重试中",
+    "mode": "A股盘中监控",
     "aShareAlerts": 16,
     "overseasAlerts": 0,
-    "alertEnabled": false
+    "alertEnabled": true
   },
   "news": [
     {
-      "time": "21:46",
+      "time": "06:33",
       "source": "A股",
       "title": "通信资金净流入居前",
       "summary": "通信当前主力净流入约 +37.58亿，页面数据来自东方财富公开行情接口。",
@@ -26,7 +26,7 @@
       ]
     },
     {
-      "time": "21:46",
+      "time": "06:33",
       "source": "A股",
       "title": "东山精密主力资金排名靠前",
       "summary": "东山精密进入当前资金净流入靠前列表，涨跌幅 +6.12%。",
@@ -37,7 +37,7 @@
       ]
     },
     {
-      "time": "21:46",
+      "time": "06:33",
       "source": "A股",
       "title": "传媒资金净流出靠前",
       "summary": "传媒当前主力净流出约 -17.42亿，可结合个股和板块榜单观察。",
@@ -47,7 +47,7 @@
       ]
     },
     {
-      "time": "21:46",
+      "time": "06:33",
       "source": "海外",
       "title": "海外与大V位保留为后续扩展",
       "summary": "X、雪球和付费讯源需要授权或额外接口；当前自动刷新先覆盖 A 股公开数据。",
@@ -483,6 +483,5 @@
       "医药生物当前资金变化约 -11.71亿。",
       "可继续与个股榜单交叉观察。"
     ]
-  },
-  "refreshError": "Failed to fetch sectors inflow: Eastmoney HTTP 502"
+  }
 }
